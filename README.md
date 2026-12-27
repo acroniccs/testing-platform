@@ -1,5 +1,17 @@
 # Online testing platform
 
+An open-source platform for creating and taking tests, with an interface in Kazakh, Russian and English. Early-stage project.
+
+- Public and private tests (access by share link)
+- Server-side scoring
+- Roles: user, creator, admin
+- Email confirmation at sign-up
+- Tab-switch detection (client-side, a deterrent rather than full protection)
+
+**Contributing:** issues and pull requests are welcome. **License:** [MIT](LICENSE).
+
+## Stack
+
 Monorepo: **NestJS** API (`backend/`) + **Next.js** app (`frontend/`), **PostgreSQL** via **[Neon](https://neon.tech)**, **Prisma**, JWT access + refresh.
 
 ## Architecture (recommended)
